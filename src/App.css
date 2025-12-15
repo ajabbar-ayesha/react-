@@ -1,0 +1,38 @@
+.card {
+  width: 250px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.card-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card-name {
+  margin: 15px 0 5px;
+}
+
+.card-desc {
+  font-size: 14px;
+  color: #555;
+}
+
+.card-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: #646cff;
+  color: white;
+  cursor: pointer;
+}
+
+.card-btn:hover {
+  background-color: #535bf2;
+}
